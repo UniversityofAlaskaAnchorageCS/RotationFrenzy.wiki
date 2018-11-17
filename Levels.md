@@ -25,4 +25,4 @@
 
 # How levels work
 # Loading of levels
-# Level JSON definition
+# [Level JSON definition](https://github.com/UniversityofAlaskaAnchorageCS/RotationFrenzy/wiki/Level-JSON-definition)
