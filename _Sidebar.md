@@ -7,7 +7,7 @@
       2. [Angles in Radians](https://github.com/UniversityofAlaskaAnchorageCS/RotationFrenzy/wiki/Angles-in-Radians)
   * How levels work
   * Loading of levels
-  * Level JSON definition
+  * [Level JSON definition](https://github.com/UniversityofAlaskaAnchorageCS/RotationFrenzy/wiki/Level-JSON-definition)
 * [Screens](https://github.com/UniversityofAlaskaAnchorageCS/RotationFrenzy/wiki/Screens)
   * MainMenuScreen
   * AboutScreen
