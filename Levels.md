@@ -1,7 +1,7 @@
 # List of levels
 
 ## Chapter 1: Rotational Kinematics Variables
-1. Angles in Degrees
+1. [Angles in Degrees](https://github.com/UniversityofAlaskaAnchorageCS/RotationFrenzy/wiki/Angles-in-Degrees)
 2. Angles in Radians
 3. Hidden Den
 4. Evade the Eagles
